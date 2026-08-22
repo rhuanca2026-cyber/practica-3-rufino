@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+main{
+    background-color: beige;
+    border-radius: 8px;
+    font-family: 'Courier New', Courier, monospace;
+}
+main section{
+    background-color: white;
+    
+    float: left;
+    width: 50%;
+    vertical-align: top;
+
+}
+main section + section{
+    
+    float: right;
+}
+footer{
+    background-color: black;
+    color: white;
+    clear: both;
+    padding: 20px;
+}
